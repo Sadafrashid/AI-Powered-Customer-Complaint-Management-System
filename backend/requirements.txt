@@ -1,0 +1,15 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+sqlalchemy==2.0.35
+pydantic==2.9.2
+pydantic-settings==2.5.2
+python-dotenv==1.0.1
+langgraph==0.2.34
+langchain-core==0.3.10
+groq==0.11.0
+pdfplumber==0.11.4
+psycopg2-binary==2.9.9
+# For MySQL instead of Postgres: comment out psycopg2-binary above and add:
+# pymysql==1.1.1
+python-multipart==0.0.9
+pytest==8.3.3
